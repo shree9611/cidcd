@@ -1,0 +1,7 @@
+{
+  "name ":"ci-cd-demo",
+  "version":"1.00",
+  "scripts":{
+    "test:;"echo 'running sample test..'"
+  }
+}
